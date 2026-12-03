@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.cache/
+
+# Checkpoints and weights (see DATA.md)
+*.pth
+*.ckpt
+*.pt
+*.safetensors
+*.bin
+
+# Arrays, media, logs
+*.npz
+*.npy
+*.mp4
+*.gif
+*.avi
+*.log
+
+# Datasets and outputs (not versioned)
+/pose_data
+/out/
+/output/
+/results/
+/results_*/
+/wandb/
+
+# dGeDi checkpoints
+/matching/feature_extractor/dGeDi/checkpoints/*
+!matching/feature_extractor/dGeDi/checkpoints/.gitkeep
+
+# Reference meshes (see reconstruction/reconstructed_meshes/README.md)
+/reconstruction/reconstructed_meshes/*
+!reconstruction/reconstructed_meshes/.gitkeep
+!reconstruction/reconstructed_meshes/README.md
+
+# Meshes rebuilt with reconstruction/make_anchors.py
+/reconstruction/anchor_results/

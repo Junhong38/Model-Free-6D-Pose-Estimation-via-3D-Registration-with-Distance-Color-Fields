@@ -1,0 +1,49 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
+--find-links https://nvidia-kaolin.s3.us-east-2.amazonaws.com/torch-2.5.0_cu124.html
+--find-links https://data.pyg.org/whl/torch-2.5.0+cu124.html
+xformers==0.0.28.post2
+pillow
+imageio
+imageio-ffmpeg
+tqdm
+easydict
+opencv-python-headless
+scipy
+ninja
+rembg
+onnxruntime
+trimesh
+open3d
+xatlas
+pyvista
+pymeshfix
+igraph
+transformers
+spconv-cu124
+gradio
+gradio_litmodel3d
+utils3d @ git+https://github.com/EasternJournalist/utils3d.git@9a4eb15e4021b67b12c460c7057d642626897ec8
+kaolin
+fire
+gdown
+viser
+rootutils
+omegaconf
+wandb
+ipdb
+torchmetrics
+einops
+safetensors
+timm
+lpips
+scikit-learn
+peft
+accelerate
+
+# clip
+clip @ git+https://github.com/openai/CLIP.git
+open_clip_torch
+
+# PartField
+torch-scatter
+boto3
